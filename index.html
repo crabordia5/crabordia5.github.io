@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久99大香蕉草丁香在线 | 久久99内容平台官方介绍</title>
+<meta name="description" content="久久99是一个聚焦大香蕉草丁香在线内容聚合与分享的品牌平台，本文介绍久久99的内容体系、使用方式与服务体系。">
+<meta name="keywords" content="久久99,大香蕉草丁香在线,久久99平台,内容聚合,在线阅读">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jiujiu99.example/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9c7e;
+  --brand-soft:#e3f2ec;
+  --ink:#16302a;
+  --ink-2:#3d5a52;
+  --muted:#6b837b;
+  --line:#d7e6e0;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --accent:#e0863a;
+  --accent-soft:#fdf1e4;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,48,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.8rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:10px 16px;border-radius:10px;z-index:99}
+
+/* 顶栏 */
+.topbar{background:var(--ink);color:#cfe4dc;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 0;flex-wrap:wrap}
+.topbar span{opacity:.85}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,111,92,.28);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:2px}
+nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:9px 14px;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;padding:0;position:relative;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* 按钮 */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 22px;border-radius:12px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#185c4c;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(47,156,126,.5);outline-offset:2px}
+.btn-sm{padding:7px 14px;font-size:.85rem;border-radius:9px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 0%,rgba(47,156,126,.18),transparent 60%),
+    radial-gradient(700px 400px at 8% 100%,rgba(224,134,58,.12),transparent 60%),
+    linear-gradient(180deg,#eef7f3,#f6faf8);
+  padding:clamp(36px,6vw,72px) 0 clamp(40px,6vw,80px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+.tagpill{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.8rem;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.tagpill i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{margin-bottom:.4em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 20px}
+.hero-stats{display:flex;gap:clamp(16px,3vw,40px);flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-figure{
+  background:#fff;border-radius:22px;padding:14px;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(-1.2deg);transition:transform .4s;
+}
+.hero-figure:hover{transform:rotate(0) translateY(-4px)}
+.hero-figure img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.78rem;color:var(--muted);padding:10px 4px 2px;text-align:center}
+
+/* 通用 section */
+section.block{padding:clamp(40px,6vw,76px) 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:52em;margin-bottom:clamp(22px,3vw,36px)}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:8px;
+}
+.sec-head h2{margin-bottom:.35em}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,50px);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.fact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.fact-list li{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);font-size:.95rem}
+.fact-list li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand);font-size:.75rem;font-weight:800;display:grid;place-items:center;margin-top:4px;
+}
+
+/* 栏目卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(16px,2.4vw,26px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,2.6vw,30px);transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdccf}
+.card:hover::after{transform:scaleX(1)}
+.card .ico{
+  width:48px;height:48px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);font-size:1.3rem;margin-bottom:14px;
+}
+.card h3{margin-bottom:.4em;font-size:1.08rem}
+.card p{color:var(--ink-2);font-size:.92rem;margin:0 0 .9em}
+.card .meta{font-size:.78rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.card .meta b{color:var(--brand);font-weight:600}
+
+/* 筛选 */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(47,156,126,.45);outline-offset:2px}
+.search-box{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:9px 14px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:180px;flex:1 1 180px;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,156,126,.15)}
+.empty{color:var(--muted);padding:26px;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* 文章列表 */
+.feed{display:grid;gap:18px}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.6vw,26px);transition:.25s;
+}
+.post:hover{box-shadow:var(--shadow);border-color:#bfdccf}
+.post-top{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.post-top time{font-size:.8rem;color:var(--muted)}
+.post-top .cat{font-size:.75rem;background:var(--accent-soft);color:#a85f1c;padding:3px 10px;border-radius:999px;font-weight:600}
+.post h3{margin-bottom:.35em}
+.post h3 a{color:var(--ink)}
+.post h3 a:hover{color:var(--brand);text-decoration:none}
+.post p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.post-body{display:none;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);color:var(--ink-2);font-size:.93rem}
+.post-body.open{display:block}
+.post-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:6px 13px;border-radius:999px;font-size:.82rem;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.act[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act[aria-pressed="true"]:hover{background:#185c4c;color:#fff}
+.act:focus-visible{outline:3px solid rgba(47,156,126,.45);outline-offset:2px}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:26px;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 26px 8px}
+.timeline li::before{
+  content:"";position:absolute;left:-24px;top:7px;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline strong{display:block;color:var(--brand);font-size:.86rem;letter-spacing:1px}
+.timeline p{margin:.3em 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* 评价 */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:22px;
+}
+.quote p{font-size:.95rem;color:var(--ink-2);font-style:italic;margin-bottom:12px}
+.quote footer{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:10px}
+.quote footer .av{width:32px;height:32px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:700;font-style:normal;font-size:.8rem}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:60em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:17px 20px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:3px solid rgba(47,156,126,.45);outline-offset:-3px}
+.faq-q .sign{flex:0 0 auto;font-size:1.3rem;color:var(--brand);transition:transform .25s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 20px 18px;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand),#2f8f74 60%,#3aa98a);
+  color:#eaf6f1;border-radius:22px;padding:clamp(28px,5vw,56px);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:24px;align-items:center;
+  box-shadow:0 18px 40px rgba(31,111,92,.25);
+}
+.cta h2{color:#fff;margin-bottom:.3em}
+.cta p{color:#d3ece2;margin:0 0 14px}
+.cta .btn-ghost{background:#fff;color:var(--brand);border-color:#fff}
+.cta .btn-ghost:hover{background:#eaf6f1;color:#185c4c}
+.cta-side{text-align:center}
+.cta-side b{display:block;font-size:2rem;color:#fff;line-height:1.2}
+.cta-side span{font-size:.82rem;color:#cfe9df}
+
+/* 订阅表单 */
+.subscribe{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.subscribe input{
+  flex:1 1 220px;font-family:inherit;font-size:.95rem;padding:12px 16px;border-radius:12px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.95);color:var(--ink);
+}
+.subscribe input:focus{outline:none;box-shadow:0 0 0 3px rgba(255,255,255,.4)}
+.subscribe .btn-primary{background:#123f34}
+.subscribe .btn-primary:hover{background:#0d2f27}
+.form-msg{font-size:.84rem;margin-top:10px;min-height:1.2em;color:#fff}
+
+/* 页脚 */
+footer.site{background:var(--ink);color:#b9d3c9;padding:clamp(36px,5vw,60px) 0 24px;margin-top:clamp(30px,5vw,60px)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:1px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:.88rem}
+footer.site a{color:#b9d3c9}
+footer.site a:hover{color:#fff;text-decoration:none}
+.foot-brand p{font-size:.88rem;color:#9dbdb1;max-width:28em}
+.foot-brand .logo{color:#fff;margin-bottom:14px}
+.foot-brand .logo small{color:#8fb0a4}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem;color:#8fb0a4;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,92,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#185c4c}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:520px}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-side{text-align:left}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(22,48,42,.12);
+    display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:10px;gap:2px}
+  nav.main a{padding:12px 14px;border-radius:10px}
+  .hero-stats{gap:20px}
+  .search-box{margin-left:0;width:100%}
+  .cta-side b{font-size:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  #toTop{right:12px;bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>久久99 · 大香蕉草丁香在线内容平台 · 每日更新精选内容</span>
+    <span>2026 年 12 月 · 内容服务持续优化中</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="久久99 首页">
+      <span class="mark" aria-hidden="true">99</span>
+      <span>久久99<small>大香蕉草丁香在线</small></span>
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于久久99</a></li>
+        <li><a href="#topics">内容栏目</a></li>
+        <li><a href="#feed">精选内容</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#voices">用户声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-primary btn-sm" href="#join">加入久久99</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tagpill"><i></i>大香蕉草丁香在线 · 内容聚合阅读品牌</span>
+      <h1>久久99大香蕉草丁香在线</h1>
+      <p class="lead">久久99是一个以「大香蕉草丁香在线」为核心的在线阅读与内容聚合品牌。我们围绕主题内容整理、栏目化呈现与阅读体验优化，为读者提供结构清晰、更新稳定、便于检索的内容服务，让每一次打开页面都能快速找到想读的部分。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#feed">浏览精选内容</a>
+        <a class="btn btn-ghost" href="#about">了解品牌定位</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>6+</b><span>核心内容栏目</span></div>
+        <div><b>1,200+</b><span>累计整理内容</span></div>
+        <div><b>98%</b><span>页面可读性评分</span></div>
+        <div><b>7×24</b><span>内容更新维护</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="久久99大香蕉草丁香在线内容平台的阅读与整理工作场景" loading="eager" width="900" height="675">
+      <figcaption>久久99内容团队正在进行主题栏目的整理与校对</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="sec-head">
+        <span class="eyebrow">About Platform</span>
+        <h2>关于久久99：把零散内容整理成可读的栏目</h2>
+        <p>久久99坚持「先整理、再呈现」的内容思路，围绕大香蕉草丁香在线主题建立分类体系，减少读者在无效信息中的来回跳转。</p>
+      </div>
+      <p>久久99并非简单的内容堆叠页面，而是一个带有编辑视角的内容品牌。我们把同一主题下的不同角度拆分为栏目、专题与短评，用统一的排版规则呈现。对长期关注「大香蕉草丁香在线」的读者来说，页面结构稳定、入口清晰往往比内容数量更重要，这也是久久99持续投入的方向。</p>
+      <p>在内容生产上，久久99采用「选题—整理—校对—发布—回访」的流程。每个专题发布后会进行可读性回访，修正表述不清或结构重复的部分。我们希望品牌在读者心中对应的是「可预期」：知道打开久久99能看到什么，也知道如何快速跳到自己关心的部分。</p>
+      <ul class="fact-list">
+        <li>栏目化组织，主题边界清晰，便于按需检索</li>
+        <li>移动端优先排版，长文短句分段，减少阅读疲劳</li>
+        <li>内容定期回访更新，保留版本说明与更新时间</li>
+        <li>页面结构遵循语义化规范，兼顾可访问性与加载效率</li>
+      </ul>
+    </div>
+    <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="久久99编辑团队整理大香蕉草丁香在线主题内容的桌面与笔记" loading="lazy" width="900" height="620">
+  </div>
+</section>
+
+<section class="block alt" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Content Sections</span>
+      <h2>久久99的内容栏目体系</h2>
+      <p>六个常设栏目覆盖从入门了解到深度阅读的不同需求，点击标签可快速筛选下方精选内容，也可以在搜索框输入关键词即时过滤。</p>
+    </div>
+    <div class="cards">
+      <article class="card" tabindex="0">
+        <div class="ico" aria-hidden="true">📚</div>
+        <h3>主题导读</h3>
+        <p>为大香蕉草丁香在线的新读者准备的第一站，用简明段落说明主题范围、常见概念与阅读顺序，避免一开始就陷入细节。</p>
+        <div class="meta"><span>更新频率：<b>每周</b></span><span>适合：初次访问</span></div>
+      </article>
+      <article class="card" tabindex="0">
+        <div class="ico" aria-hidden="true">🧭</div>
+        <h3>栏目综述</h3>
+        <p>把同一主题下的多个角度放在一起对照，帮助读者建立整体印象。综述类内容更强调结构，段落之间保持逻辑衔接。</p>
+        <div class="meta"><span>更新频率：<b>双周</b></span><span>适合：系统了解</span></div>
+      </article>
+      <article class="card" tabindex="0">
+        <div class="ico" aria-hidden="true">🔍</div>
+        <h3>细节解析</h3>
+        <p>针对读者常问的具体问题展开说明，单篇聚焦一个要点，篇幅适中，适合在碎片时间里快速读完一个完整观点。</p>
+        <div class="meta"><span>更新频率：<b>每周三次</b></span><span>适合：带着问题阅读</span></div>
+      </article>
+      <article class="card" tabindex="0">
+        <div class="ico" aria-hidden="true">🗂️</div>
+        <h3>专题归档</h3>
+        <p>把往期内容按时间与主题归档，形成可回溯的内容库。归档页强调索引效率，读者可以按月份与栏目两个维度查找。</p>
+        <div class="meta"><span>更新频率：<b>每月</b></span><span>适合：长期跟踪</span></div>
+      </article>
+      <article class="card" tabindex="0">
+        <div class="ico" aria-hidden="true">✍️</div>
+        <h3>编辑短评</h3>
+        <p>编辑团队对近期内容的简短观察与补充说明，语气克制，只补充信息不替代正文，作为阅读后的延伸参考。</p>
+        <div class="meta"><span>更新频率：<b>不定期</b></span><span>适合：老读者</span></div>
+      </article>
+      <article class="card" tabindex="0">
+        <div class="ico" aria-hidden="true">🛠️</div>
+        <h3>使用指南</h3>
+        <p>介绍久久99页面的检索方式、栏目入口与阅读设置，帮助读者用更少的操作找到目标内容，也汇总常见使用问题。</p>
+        <div class="meta"><span>更新频率：<b>按需</b></span><span>适合：所有访客</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="feed">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Selected Reading</span>
+      <h2>久久99精选内容</h2>
+      <p>以下内容围绕大香蕉草丁香在线主题整理，可按标签筛选，也可使用搜索框即时过滤。展开正文、点赞与收藏都会保留当前页面状态。</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="内容标签筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="导读" aria-pressed="false">主题导读</button>
+      <button class="chip" data-filter="解析" aria-pressed="false">细节解析</button>
+      <button class="chip" data-filter="专题" aria-pressed="false">专题归档</button>
+      <div class="search-box">
+        <label class="skip" for="searchInput">搜索精选内容</label>
+        <input id="searchInput" type="search" placeholder="搜索标题或内容关键词…" autocomplete="off">
+        <button class="btn btn-ghost btn-sm" id="clearSearch" type="button">清空</button>
+      </div>
+    </div>
+
+    <div class="feed" id="feedList">
+
+      <article class="post" data-tag="导读" data-text="久久99 大香蕉草丁香在线 阅读入口 概念 阅读顺序">
+        <div class="post-top"><span class="cat">主题导读</span><time datetime="2026-11-28">2026-11-28</time></div>
+        <h3><a href="#feed">从入口到正文：大香蕉草丁香在线的阅读顺序建议</a></h3>
+        <p>第一次接触这个主题的读者，最容易在入口处反复折返。久久99建议先读导读、再看栏目综述，最后进入细节解析，用一条稳定的阅读路径建立整体印象。</p>
+        <div class="post-body">
+          <p>导读页承担的是「地图」作用：它说明主题包含哪些部分，以及各部分之间的关系。读完导读后，读者应能回答三个问题——这个主题大概讲什么、可以从哪些角度切入、下一步该打开哪一页。久久99把这三件事写进导读正文，而不是分散在多个角落。</p>
+          <p>栏目综述适合在导读之后阅读。它把同类内容放在一起比较，让读者看到差异而非孤立信息。最后再进入细节解析，此时阅读目的已经明确，理解成本会显著降低。</p>
+        </div>
+        <div class="post-acts">
+          <button class="act expand" type="button" aria-expanded="false">展开正文</button>
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="num">36</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="解析" data-text="久久99 大香蕉草丁香在线 栏目 结构 说明">
+        <div class="post-top"><span class="cat">细节解析</span><time datetime="2026-11-22">2026-11-22</time></div>
+        <h3><a href="#feed">栏目结构为何重要：久久99的页面组织思路</a></h3>
+        <p>栏目结构不是装饰，而是读者理解内容的前提。把相近内容放在同一层级，能显著减少来回跳转的次数，这一点在长内容阅读中尤其明显。</p>
+        <div class="post-body">
+          <p>久久99把栏目分为常设与临时两类。常设栏目位置固定，承担稳定的入口职责；临时专题随内容节奏调整，用于集中呈现阶段性主题。两类栏目共享同一种卡片样式，保持视觉一致，但通过标签颜色区分性质。</p>
+          <p>在移动端，栏目入口收进折叠菜单，避免首屏被导航占满。桌面端则保留横向导航，提高一次点击的到达率。这种差异处理让同一套内容在不同设备上都能保持合理密度。</p>
+        </div>
+        <div class="post-acts">
+          <button class="act expand" type="button" aria-expanded="false">展开正文</button>
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="num">24</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="专题" data-text="久久99 大香蕉草丁香在线 专题 归档 月度 索引">
+        <div class="post-top"><span class="cat">专题归档</span><time datetime="2026-11-15">2026-11-15</time></div>
+        <h3><a href="#feed">十一月专题回顾：内容归档的三个整理原则</a></h3>
+        <p>归档不是简单堆叠。久久99在十一月专题中尝试按「主题—时间—体裁」三层索引整理内容，让读者能在两次点击内找到目标篇目。</p>
+        <div class="post-body">
+          <p>第一层是主题，决定内容归属；第二层是时间，用于判断新旧；第三层是体裁，帮助读者选择阅读方式。三层索引都写在归档页开头，读者可以先看目录再决定是否深入。</p>
+          <p>归档页还保留每篇内容的一句话摘要，摘要由编辑在发布时同步撰写，不做事后补写，以保证信息与正文一致。这个细节让归档页从「列表」变成「可扫读的索引」。</p>
+        </div>
+        <div class="post-acts">
+          <button class="act expand" type="button" aria-expanded="false">展开正文</button>
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="num">18</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="解析" data-text="久久99 大香蕉草丁香在线 移动端 阅读体验 适配">
+        <div class="post-top"><span class="cat">细节解析</span><time datetime="2026-11-08">2026-11-08</time></div>
+        <h3><a href="#feed">移动端阅读体验：字距、行宽与滚动节奏</a></h3>
+        <p>移动端阅读的核心是节奏。久久99通过行宽控制、段落留白与适度的字号层级，减少读者在手机上阅读长内容时的疲惫感。</p>
+        <div class="post-body">
+          <p>行宽过宽会导致视线回扫困难，过窄则频繁换行打断语义。久久99在窄屏下将正文行宽控制在约 30 到 36 个汉字之间，并保持 1.8 倍行高，让段落边界清晰可见。</p>
+          <p>滚动节奏依赖留白。每个区块之间保留稳定的垂直间距，读者在滑动时能感知«一段结束、一段开始»。这种可预期感比花哨的动效更有价值。</p>
+        </div>
+        <div class="post-acts">
+          <button class="act expand" type="button" aria-expanded="false">展开正文</button>
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="num">41</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="导读" data-text="久久99 大香蕉草丁香在线 关键词 检索 搜索 技巧">
+        <div class="post-top"><span class="cat">主题导读</span><time datetime="2026-10-30">2026-10-30</time></div>
+        <h3><a href="#feed">如何用一句话描述自己的阅读需求</a></h3>
+        <p>检索效率取决于问题描述。把「我想看点什么」改写成「我想了解哪一部分」，往往能直接缩短一半查找时间。</p>
+        <div class="post-body">
+          <p>久久99在搜索框旁保留了示例提示，但更重要的是读者自己的表达习惯。建议用「主题 + 角度」的方式描述需求，例如「主题的整理方式」「某个栏目的更新时间」，这样得到的筛选结果更贴近目标。</p>
+          <p>如果一次搜索没有结果，可以尝试更换同义表达或减少限定词。搜索采用前端即时过滤，输入过程中就能看到结果变化，便于快速调整。</p>
+        </div>
+        <div class="post-acts">
+          <button class="act expand" type="button" aria-expanded="false">展开正文</button>
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="num">29</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="专题" data-text="久久99 大香蕉草丁香在线 内容回访 校对 更新">
+        <div class="post-top"><span class="cat">专题归档</span><time datetime="2026-10-21">2026-10-21</time></div>
+        <h3><a href="#feed">内容回访机制：发布之后还需要做什么</a></h3>
+        <p>发布是内容的开始而非结束。久久99对已上线内容设置回访节点，检查表述是否仍准确、结构是否仍清晰，并记录修订说明。</p>
+        <div class="post-body">
+          <p>回访分为两类：轻度检查与结构调整。轻度检查只校正措辞与错漏，不改变结构；结构调整涉及段落顺序或栏目归属，需要在页面内标注更新时间与修订范围。</p>
+          <p>标注修订并不是为了展示工作量，而是给读者一个判断依据——他们能知道自己正在读的版本处于哪个阶段，这对长期关注同一主题的读者尤其重要。</p>
+        </div>
+        <div class="post-acts">
+          <button class="act expand" type="button" aria-expanded="false">展开正文</button>
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="num">15</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty" id="emptyTip">没有匹配的内容，请尝试其他关键词或切换标签。</p>
+  </div>
+</section>
+
+<section class="block alt" id="journey">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Milestones</span>
+      <h2>久久99的发展历程</h2>
+      <p>从单一主题页到多栏目内容品牌，久久99的每一步都围绕「让内容更容易被读到」展开。</p>
+    </div>
+    <ol class="timeline">
+      <li><strong>2023 · 起步</strong><p>久久99以单页形式上线，集中整理大香蕉草丁香在线主题的基础内容，确立简明、克制的页面风格。</p></li>
+      <li><strong>2024 · 栏目化</strong><p>建立导读、综述、解析三类常设栏目，形成稳定的内容结构，并引入移动端优先的排版方案。</p></li>
+      <li><strong>2025 · 检索优化</strong><p>上线标签筛选与前端即时搜索，读者可以在不刷新页面的情况下完成内容定位，归档页同步改版。</p></li>
+      <li><strong>2026 · 体验完善</strong><p>完善内容回访机制，补充修订说明与更新时间，页面在可访问性与加载效率上进一步优化。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="voices">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Reader Voices</span>
+      <h2>读者的反馈与编辑观察</h2>
+      <p>来自长期读者的使用反馈，帮助久久99持续调整栏目顺序与阅读细节。</p>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote">
+        <p>「最直接的变化是不用反复找入口了。打开久久99，知道从导读进，再按栏目往下读，节奏很清楚。」</p>
+        <footer><span class="av" aria-hidden="true">陈</span><span>陈同学 · 关注 8 个月</span></footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>「搜索框的即时反馈挺实用，输入一半就能看出有没有相关内容，省得来回翻页。」</p>
+        <footer><span class="av" aria-hidden="true">林</span><span>林女士 · 长期读者</span></footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>「归档页的一句话摘要做得细，扫一遍就知道哪篇值得细读，这个设计比单纯列标题更省时间。」</p>
+        <footer><span class="av" aria-hidden="true">周</span><span>周先生 · 内容从业者</span></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于久久99的常见问题</h2>
+      <p>以下问题整理自读者反馈，点击标题即可展开答案。</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">久久99主要提供什么内容？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">久久99围绕大香蕉草丁香在线主题提供栏目化的内容整理，包括主题导读、栏目综述、细节解析与专题归档，并配有编辑短评与使用指南。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">导读与解析类栏目通常每周更新，综述类双周更新，专题归档按月整理。遇到主题结构调整时会额外发布编辑短评说明变化。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何使用页面上的搜索与筛选？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">在精选内容区上方的搜索框输入关键词即可即时过滤标题与正文摘要，标签按钮用于按栏目筛选，两者可以叠加使用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容会标注修订记录吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">会。结构发生调整的内容会标注更新时间与修订范围，便于长期读者判断当前版本所处的阶段。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以在移动设备上阅读吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。久久99采用移动端优先的响应式布局，导航在窄屏下折叠为菜单，正文行宽与字号均针对小屏做了调整。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>与久久99一起，持续整理有价值的内容</h2>
+        <p>订阅久久99的栏目更新提醒，第一时间收到新栏目与专题归档通知。我们只在内容更新时发送消息，不做无关推送。</p>
+        <form class="subscribe" id="subForm" novalidate>
+          <label class="skip" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+      <div class="cta-side">
+        <b>6</b><span>常设栏目持续更新</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" aria-label="久久99 首页">
+          <span class="mark" aria-hidden="true">99</span>
+          <span>久久99<small>大香蕉草丁香在线</small></span>
+        </a>
+        <p>久久99是围绕大香蕉草丁香在线主题的内容聚合与整理品牌，致力于提供结构清晰、更新稳定的在线阅读体验。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#topics">主题导读</a></li>
+          <li><a href="#topics">栏目综述</a></li>
+          <li><a href="#topics">细节解析</a></li>
+          <li><a href="#topics">专题归档</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#journey">发展历程</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#feed">精选内容</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久99 · 大香蕉草丁香在线内容平台</span>
+      <span>页面内容为品牌展示与栏目介绍</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('siteNav');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 展开正文 */
+  document.querySelectorAll('.post').forEach(function(post){
+    var body = post.querySelector('.post-body');
+    var btn = post.querySelector('.act.expand');
+    if(!body || !btn) return;
+    btn.addEventListener('click', function(){
+      var open = body.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起正文' : '展开正文';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          if(other.nextElementSibling) other.nextElementSibling.classList.remove('open');
+        }
+      });
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(panel) panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var searchInput = document.getElementById('searchInput');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#feedList .post'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(post){
+      var tag = post.getAttribute('data-tag') || '';
+      var text = (post.getAttribute('data-text') || '') + ' ' + post.textContent.toLowerCase();
+      var tagOk = (currentFilter === 'all') || (tag === currentFilter);
+      var kwOk = !kw || text.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      post.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  var clearBtn = document.getElementById('clearSearch');
+  if(clearBtn){
+    clearBtn.addEventListener('click', function(){
+      if(searchInput){ searchInput.value = ''; searchInput.focus(); }
+      applyFilter();
+    });
+  }
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (emailInput && emailInput.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      if(!ok){
+        if(formMsg){ formMsg.textContent = '请输入有效的邮箱地址后再提交。'; formMsg.style.color = '#ffe6c7'; }
+        if(emailInput) emailInput.focus();
+        return;
+      }
+      if(formMsg){ formMsg.textContent = '订阅成功，新的栏目更新会发送到该邮箱。'; formMsg.style.color = '#ffffff'; }
+      form.reset();
+      showToast('订阅成功，感谢关注久久99');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.jiujiu99.example/#brand",
+      "name":"久久99",
+      "alternateName":"久久99大香蕉草丁香在线",
+      "url":"https://www.jiujiu99.example/",
+      "description":"久久99是围绕大香蕉草丁香在线主题的内容聚合与在线阅读品牌，提供栏目化内容整理与检索服务。"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.jiujiu99.example/#website",
+      "url":"https://www.jiujiu99.example/",
+      "name":"久久99",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.jiujiu99.example/#brand"},
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.jiujiu99.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"久久99主要提供什么内容？","acceptedAnswer":{"@type":"Answer","text":"久久99围绕大香蕉草丁香在线主题提供栏目化的内容整理，包括主题导读、栏目综述、细节解析与专题归档。"}},
+        {"@type":"Question","name":"内容多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"导读与解析类栏目通常每周更新，综述类双周更新，专题归档按月整理。"}},
+        {"@type":"Question","name":"如何使用页面上的搜索与筛选？","acceptedAnswer":{"@type":"Answer","text":"在精选内容区上方的搜索框输入关键词即可即时过滤，标签按钮用于按栏目筛选，两者可以叠加使用。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
